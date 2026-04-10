@@ -1,0 +1,76 @@
+<testsuites id="" name="" tests="9" failures="1" skipped="2" errors="0" time="4.189210999999999">
+<testsuite name="AnnotationsTags.spec.js" timestamp="2025-06-04T07:14:27.937Z" hostname="chromium" tests="9" failures="1" skipped="2" time="0.058" errors="0">
+<testcase name="Test 001" classname="AnnotationsTags.spec.js" time="0.007">
+<system-out>
+<![CDATA[Inside Test001
+]]>
+</system-out>
+</testcase>
+<testcase name="Test 002" classname="AnnotationsTags.spec.js" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Test 003" classname="AnnotationsTags.spec.js" time="0.011">
+<system-out>
+<![CDATA[Inside Test003
+]]>
+</system-out>
+</testcase>
+<testcase name="Test 004" classname="AnnotationsTags.spec.js" time="0">
+<properties>
+<property name="fixme" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Test 005" classname="AnnotationsTags.spec.js" time="0.013">
+<properties>
+<property name="slow" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[Inside Test005
+]]>
+</system-out>
+</testcase>
+<testcase name="Test 006" classname="AnnotationsTags.spec.js" time="0.008">
+<properties>
+<property name="fail" value="">
+</property>
+</properties>
+<failure message="AnnotationsTags.spec.js:25:5 Test 006" type="FAILURE">
+<![CDATA[  [chromium] › AnnotationsTags.spec.js:25:5 › Test 006 ─────────────────────────────────────────────
+
+    Expected to fail, but passed.
+]]>
+</failure>
+<system-out>
+<![CDATA[Inside Test006
+]]>
+</system-out>
+</testcase>
+<testcase name="Test 007 @smoke" classname="AnnotationsTags.spec.js" time="0.005">
+<system-out>
+<![CDATA[Inside Test007
+]]>
+</system-out>
+</testcase>
+<testcase name="Test 008 @regression" classname="AnnotationsTags.spec.js" time="0.007">
+<system-out>
+<![CDATA[Inside Test008
+]]>
+</system-out>
+</testcase>
+<testcase name="Test 009" classname="AnnotationsTags.spec.js" time="0.007">
+<system-out>
+<![CDATA[Inside Test009
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

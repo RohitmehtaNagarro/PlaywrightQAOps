@@ -1,0 +1,10 @@
+{
+    "001": {
+        "emp_id": "001",
+        "name": "Raman",
+        "age": 31,
+        "department": "QA",
+        "role": "QA Auto",
+        "salary": 50.0
+    }
+}
